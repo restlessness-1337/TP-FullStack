@@ -91,8 +91,8 @@ gestion-voitures-fullstack/
 
 **1️⃣ Cloner le projet**
 ```bash
-git clone https://github.com/IlyassChraa/gestion-voitures-fullstack.git
-cd gestion-voitures-fullstack
+git clone https://github.com/restlessness-1337/TP-FullStack.git
+cd Tp-FullStack
 ```
 
 **2️⃣ Démarrer tous les services**
